@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/birthstones?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [month] (required) - The month number (1-12) or name
+/// * [month] (required) - The month number (1-12, leading zero allowed), full name, or abbreviation (Jan, Sept)
 class BirthstonesClient {
   final String apiKey;
   final String baseUrl;

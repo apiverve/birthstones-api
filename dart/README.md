@@ -1,6 +1,6 @@
 # Birthstones API - Dart/Flutter Client
 
-Birthstones is a comprehensive lookup API for birthstone information. It returns detailed data about gemstones associated with each birth month, including the primary stone, alternate stones, colors, meanings, and zodiac associations.
+Birthstones is a comprehensive lookup API for birthstone information. It returns detailed data about gemstones associated with each birth month, including the primary stone, alternate stones, colors, meanings, and zodiac associations. For entertainment purposes only.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_birthstones.svg)](https://pub.dev/packages/apiverve_birthstones)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_birthstones: ^1.2.6
+  apiverve_birthstones: ^1.2.7
 ```
 
 Then run:
