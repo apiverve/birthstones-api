@@ -1,10 +1,10 @@
 [project]
 name = "apiverve-birthstones"
-version = "1.2.6"
+version = "1.2.7"
 authors = [
   { name="APIVerve", email="hello@apiverve.com" },
 ]
-description = "Birthstones is a comprehensive lookup API for birthstone information. It returns detailed data about gemstones associated with each birth month, including the primary stone, alternate stones, colors, meanings, and zodiac associations."
+description = "Birthstones is a comprehensive lookup API for birthstone information. It returns detailed data about gemstones associated with each birth month, including the primary stone, alternate stones, colors, meanings, and zodiac associations. For entertainment purposes only."
 keywords = ["birthstone", "gemstone", "month", "zodiac", "jewelry"]
 readme = "README.md"
 requires-python = ">=3.9"

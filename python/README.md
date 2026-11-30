@@ -1,7 +1,7 @@
 Birthstones API
 ============
 
-Birthstones is a comprehensive lookup API for birthstone information. It returns detailed data about gemstones associated with each birth month, including the primary stone, alternate stones, colors, meanings, and zodiac associations.
+Birthstones is a comprehensive lookup API for birthstone information. It returns detailed data about gemstones associated with each birth month, including the primary stone, alternate stones, colors, meanings, and zodiac associations. For entertainment purposes only.
 
 
 [![PyPI version](https://img.shields.io/pypi/v/apiverve-birthstones.svg)](https://pypi.org/project/apiverve-birthstones/)
