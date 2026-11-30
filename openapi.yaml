@@ -5,7 +5,7 @@ info:
     Birthstones is a comprehensive lookup API for birthstone information. It
     returns detailed data about gemstones associated with each birth month,
     including the primary stone, alternate stones, colors, meanings, and zodiac
-    associations.
+    associations. For entertainment purposes only.
   termsOfService: https://apiverve.com/terms/
   contact:
     name: APIVerve Support
@@ -29,7 +29,9 @@ paths:
           schema:
             type: string
           required: true
-          description: The month number (1-12) or name
+          description: >-
+            The month number (1-12, leading zero allowed), full name, or
+            abbreviation (Jan, Sept)
           example: '5'
       responses:
         '200':
