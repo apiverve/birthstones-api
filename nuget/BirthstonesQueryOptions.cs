@@ -11,7 +11,7 @@ namespace APIVerve.API.Birthstones
     public class BirthstonesQueryOptions
     {
         /// <summary>
-        /// The month number (1-12) or name
+        /// The month number (1-12, leading zero allowed), full name, or abbreviation (Jan, Sept)
         /// </summary>
         [JsonProperty("month")]
         public string Month { get; set; }
